@@ -1,0 +1,13 @@
+# Archivos de construccion del reporte
+create_report.js
+generate_screenshots.py
+screenshots/
+reporte_mcp_agente.docx
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
